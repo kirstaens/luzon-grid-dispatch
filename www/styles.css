@@ -1,0 +1,469 @@
+/* === Base === */
+html, body {
+  background: #0A0B0E;
+  color: #F8FAFC;
+  font-family: 'Geist', 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+  font-weight: 400;
+}
+
+body {
+  background: linear-gradient(to top, #1A1D24 0%, #0A0B0E 100%);
+  background-attachment: fixed;
+  min-height: 1080px;
+}
+
+/* Title */
+.title {
+  font-family: 'Geist', 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+/* === Sidebar === */
+.well {
+  background: #12141A;
+  border: none;
+  border-radius: 24px;
+  box-shadow: none;
+  padding: 20px;
+  margin: 24px 0;
+}
+
+.control-label {
+  font-family: 'Geist', 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  color: #94A3B8;
+}
+
+/* === Plant group checkboxes === */
+.plant-groups .checkbox {
+  background: #1A1D24;
+  border-radius: 12px;
+  margin: 8px 0;
+  padding: 10px 12px 10px 12px;
+}
+
+.plant-groups .checkbox label {
+  color: #F8FAFC;
+  cursor: pointer;
+  padding-left: 22px;
+}
+
+.plant-groups input[type="checkbox"] {
+  accent-color: #FF5E00;
+}
+
+.choice-heading {
+  display: block;
+  font-family: 'Geist', 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  color: #F8FAFC;
+}
+
+.choice-desc {
+  display: block;
+  font-weight: 400;
+  font-size: 8px;
+  line-height: 1.5;
+  color: #94A3B8;
+  margin-top: 2px;
+}
+
+/* === Buttons === */
+.btn, 
+.select-all-btn,
+.reset-btn,
+.minimize-btn {
+  font-family: 'Geist', 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+  font-weight: 600;
+  border-radius: 999px;
+  padding: 8px 18px;
+}
+
+.minimize-btn {
+  display: block;
+  width: 100%;
+  margin-top: 18px;
+  color: #1A0B00;
+  background: #FFA800;
+  border: none;
+}
+
+.select-all-btn {
+  color: #10B981;
+  background: rgba(16, 185, 129, .10);
+  border: 1px solid #10B981;
+}
+
+.reset-btn {
+  color: #94A3B8;
+  background: #12141A;
+  border: 1px solid #94A3B8;
+}
+
+/* === CO2 controls === */
+.co2-toggle {
+  margin-top: 16px;
+  color: #F8FAFC;
+}
+
+.co2-toggle label {
+  font-family: 'Geist', 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+  font-size: 12px;
+  color: #94A3B8;
+}
+
+.form-check-input:checked {
+  background-color: #FF5E00;
+  border-color: #FF5E00;
+}
+
+.co2-limit { margin-top: 8px; }
+
+.form-control,
+input[type="number"],
+input[type="text"],
+select {
+  background: #1A1D24;
+  color: #F8FAFC;
+  border: none;
+  border-radius: 12px;
+  box-shadow: none;
+  font-family: 'Geist', 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+}
+
+/* === Navigation tabs === */
+.nav-tabs {
+  border-bottom: 1px solid #E2E8F0;
+  margin-bottom: 8px;
+}
+
+.nav-tabs > li > a, .nav-tabs .nav-link {
+  font-family: 'Geist', 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+  font-weight: 600;
+  color: #94A3B8;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+}
+
+.nav-tabs > li > a:hover,
+.nav-tabs .nav-link:hover {
+  color: #F8FAFC;
+  background: transparent;
+  border-bottom-color: #E2E8F0;
+}
+
+.nav-tabs > li.active > a,
+.nav-tabs > li.active > a:hover,
+.nav-tabs > li.active > a:focus,
+.nav-tabs .nav-link.active {
+  color: #FFA800;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid #FFA800;
+}
+
+/* === Placeholder text === */
+.placeholder {
+  background: #12141A;
+  border: 1px dashed #9CA3AC;
+  border-radius: 16px;
+  color: #94A3B8;
+  font-family: 'Geist', 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+  font-size: 16px;
+  padding: 28px;
+  text-align: center;
+}
+
+/* === Circular boxes containing status === */
+.optimal-status,
+.infeasible-status,
+.invalid-status {
+  display: inline-block;
+  font-family: 'Geist', 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+  font-weight: 600;
+  border-radius: 999px;
+  padding: 8px 18px;
+  margin-bottom: 16px;
+}
+
+.optimal-status {
+  color: #10B981;
+  background: rgba(16, 185, 129, .10);
+  border: 1px solid #10B981;
+}
+
+.infeasible-status {
+  color: #F87171;
+  background: rgba(248, 113, 113, .10);
+  border: 1px solid #F87171;
+}
+
+.invalid-status {
+  color: #FDA600;
+  background: rgba(253, 166, 0, .10);
+  border: 1px solid #FDA600;
+}
+
+/* === Summary cards === */
+.sum-card-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.metric-card {
+  flex: 1 1 160px;
+  background: #12141A;
+  border: none;
+  border-radius: 16px;
+  padding: 16px 18px;
+}
+
+.metric-label {
+  font-family: 'Geist', 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+  font-size: 11px;
+  text-transform: uppercase;
+  color: #94A3B8;
+  margin-bottom: 6px;
+}
+
+.metric-value {
+  font-family: 'Geist', 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  color: #F8FAFC;
+}
+
+/* Targets the value of the first card in the row and limits it to the optimal results*/
+.results-optimal .metric-card:first-child .metric-value {
+  color: #FFA800;
+}
+
+/* === Section titles === */
+.section-title {
+  font-family: 'Geist', 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  color: #94A3B8;
+  margin: 24px 0 10px;
+}
+
+/* == Minimization result tables === */
+
+/* Scroller that wraps table */
+.table-scroll {
+  overflow-x: auto;      /* also clips the table to the rounded corners */
+  background: #12141A;
+  border: 1px solid #2A2F3A;
+  border-radius: 16px;
+  padding: 0;
+}
+
+/* Table */
+.table-scroll table, table.table {
+  width: 100%;
+  margin: 0;
+  background: #12141A;
+  color: #F8FAFC;
+  font-family: 'Geist', 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums; /* Makes width similar for all values */
+}
+
+/* Styles column headers */
+.table-scroll th, table.table > thead > tr > th {
+  background: #1A1D24;
+  color: #CBD5E1;
+  font-weight: 600;
+  border-bottom: 1px solid #2A2F3A;
+  border-top: none;
+  text-align: right;
+  padding: 10px 14px;
+}
+
+/* Targets the first column and the first cell in every row (plant group names)*/
+.table-scroll th:first-child,
+.table-scroll td:first-child {
+  text-align: left;
+  font-family: 'Geist', 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+  font-weight: 600;
+  color: #F8FAFC;
+}
+
+/* Styles body cells */
+.table-scroll td,
+table.table > tbody > tr > td {
+  background: #12141A;
+  border-top: 1px solid #2A2F3A;
+  padding: 10px 14px;
+  text-align: right;
+  color: #F8FAFC;
+}
+
+/* Styles every odd row */
+.table-striped > tbody > tr:nth-of-type(odd) > td {
+  background: #161920;
+}
+
+/* === Simplex tableau ===*/
+
+/* --- Iteration dropdown --- */
+.iteration-select {
+  margin-bottom: 16px;
+}
+
+.iteration-select select {
+  cursor: pointer;
+}
+
+select option {
+  background: #1A1D24;
+  color: #F8FAFC;
+}
+
+/* Vertical scroller that wraps heading, pivot note, and table */
+.iterations-scroll {
+  max-height: 865px;
+  overflow-y: auto;
+  padding-right: 6px;
+}
+
+/* Styles heading */
+.iterations-scroll h5 {
+  font-family: 'Geist', 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+  font-weight: 700;
+  margin-top: 28px;
+}
+
+/* Styles pivot-note */
+.pivot-note {
+  font-family: 'Geist', 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+  font-size: 13px;
+  color: #FFB599;
+  margin: 4px 0 10px;
+}
+
+/* Horizontal scroller that wraps table */
+.tableau-scroll {
+  overflow: auto;
+  background: #12141A;
+  border: 1px solid #2A2F3A;
+  border-radius: 12px;
+  margin-bottom: 8px;
+}
+
+/* Gives the table its own vertical scroller */
+.tableau-scroll.tall {
+  max-height: 460px;
+}
+
+/* Table base style */
+table.tableau {
+  border-collapse: separate; /* Keep borders while scrolling */
+  border-spacing: 0;
+  width: max-content;
+  min-width: 100%;
+  background: #12141A;
+  font-family: 'Geist', 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  color: #F8FAFC;
+}
+
+/* Styling for every cell */
+table.tableau th, table.tableau td {
+  padding: 8px 12px;
+  text-align: right;
+  white-space: nowrap; /* Stops cells from forming 2 lines */
+  background: #12141A;
+  border-bottom: 1px solid #2A2F3A;
+  border-right: 1px solid #2A2F3A;
+}
+
+/* Sets color for every even row */
+table.tableau tbody tr:nth-child(even) td {
+  background: #161920;
+}
+
+/* Makes header stay even when scrolling */
+table.tableau thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: #1A1D24;
+  color: #CBD5E1;
+  font-weight: 600;
+}
+
+/* Makes row labels stay visible while scrolling sideways */
+table.tableau th.row-label,
+table.tableau th.pivot-label {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  text-align: left;
+  background: #1A1D24;
+  color: #F8FAFC;
+  font-weight: 600;
+}
+
+/* Makes the corner where row and column headers collide stay on top too */
+table.tableau thead th:first-child {
+  left: 0;
+  z-index: 3;
+}
+
+/* z-index: sets which components goes on top */
+/* row header -> column header -> corner */
+
+/* Objective row */
+table.tableau tr.z-row td,
+table.tableau tr.z-row th {
+  background: #201D18;
+  border-top: 2px solid #654811;
+  color: #FFB599;
+  font-weight: 600;
+}
+
+/* --- Pivot highlighting --- */
+table.tableau td.pivot-cell,
+table.tableau tbody tr:nth-child(even) td.pivot-cell {
+  background: #3A2C0E;
+}
+
+table.tableau td.pivot-element,
+table.tableau tbody tr:nth-child(even) td.pivot-element {
+  background: #FFA800;
+  color: #1A0B00;
+  font-weight: 700;
+}
+
+table.tableau th.pivot-label {
+  background: #4A3410;
+  color: #FFA800;
+}
+
+/* --- Infeasible --- */
+table.tableau td.infeasible-col,
+table.tableau tbody tr:nth-child(even) td.infeasible-col {
+  background: #4A2328;
+}
+
+table.tableau th.infeasible-label {
+  background: #5A2428;
+  color: #F87171;
+}
+
+/* Scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #475569 #12141A;
+}
